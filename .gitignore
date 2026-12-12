@@ -1,0 +1,10 @@
+.env
+*.db
+notifications.log
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+seed.json
